@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Portfólio Flavio</title>
+</head>
+
+<body>
+
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contatos</a>
+            </li>
+        </ul>
+
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+
+        <img src="./img/fotoFlavio.png" alt="Foto do Flavio Dias" class="foto-perfil">
+        <h1>Flavio Dias</h1>
+        <p class="cabecalho-sub-titulo">Estudante de Desenvolvimento de Software</p>
+
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+               Olá! Meu nome é Flavio e sou um desenvolvedor em formação. Minha jornada na tecnologia começou com a
+                curiosidade de entender como as aplicações funcionam por trás da interface, o que me levou a cursar 
+                Desenvolvimento de Software.
+
+            </p>
+
+            <p class="sobre-paragrafo">
+                Hoje, transito entre o Front-end (criando layouts responsivos) e o Back-end, onde experimento a 
+                robustez do Java e a versatilidade do Python. Já entreguei diversos desafios de lógica e pequenos 
+                sistemas (como APIs e sites institucionais) que me deram autonomia com Git e GitHub. Estou pronto para
+                 dar o próximo passo e colaborar em projetos reais como estagiário.
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+            <div class="projetos-card">
+                <img src="./img/Campo_minado_3.png" alt="" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">APP Campo Minado</h3>
+                    <p class="paragrafo-projetos">O aplicativo de campo minado é um jogo mobile desenvolvido para
+                         proporcionar uma experiência interativa e desafiadora, onde o usuário precisa utilizar
+                          lógica e estratégia para identificar as células seguras e evitar as minas.
+                         </p>
+
+                    <a href="projetos/projeto1.html" class="botao-projeto">
+                        Ver projeto
+                    </a>
+
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="./img/loja_de_brinquedo.png" alt="" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">API Loja de Brinquedo</h3>
+                    <p class="paragrafo-projetos">O sistema da Loja de Brinquedos é uma aplicação desenvolvida para
+                         gerenciar e organizar os produtos disponíveis para venda, permitindo o cadastro, consulta 
+                         e controle das informações de forma eficiente. </p>
+
+                        <a href="projetos/projeto2.html" class="botao-projeto">
+                        Ver projeto
+                    </a>
+
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="./img/projeto_aparecida .png" alt="" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">Projeto Aparecida</h3>
+                    <p class="paragrafo-projetos">Sistema desenvolvido para digitalizar o processo 
+                        de venda de passagens e gestão de viagens para grupos religiosos, 
+                        proporcionando mais organização e controle das informações. 
+                    </p>
+
+                        <a href="projetos/projeto3.html" class="botao-projeto">
+                        Ver projeto
+                    </a>
+                    
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="./img/foodApp.png" alt="" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">FoodApp</h3>
+                    <p class="paragrafo-projetos">
+                        Aplicativo mobile desenvolvido em React Native com Expo, que simula o fluxo completo 
+                        de um pedido em um restaurante, desde a escolha dos itens até a finalização do pagamento.
+                         Permite ao usuário visualizar o cardápio, selecionar produtos, acompanhar o pedido.
+                    </p>
+
+                        <a href="projetos/projeto4.html" class="botao-projeto">
+                        Ver projeto
+                    </a>
+
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="./img/BPG.png" alt="" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">BPG-MOBILE</h3>
+                    <p class="paragrafo-projetos">  O BPG-MOBILE é um sistema que realiza o controle de estoque, vendas e ordens de
+                         serviço de produtos 
+                        eletrônicos e acessórios. Ele resolve a falta de organização e controle nos processos do negócio, 
+                        centralizando informações e facilitando a gestão de vendas e reparos.</p>
+
+                        <a href="projetos/projeto5.html" class="botao-projeto">
+                        Ver projeto
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+        <form class="formulario-contato" id="formulario">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua mensagem" rows="6" id="mensagem"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+        </form>
+
+    </section>
+
+    <script>
+        const form = document.getElementById("formulario");
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const nome = document.getElementById('nome').value;
+            const mensagem = document.getElementById('mensagem').value;
+            const telefone = '5511966946194';
+
+            if (!nome || !mensagem) {
+                alert("Preencha todos os campos!");
+                return;
+            }
+
+            const texto = `Olá! Me chamo ${nome}. ${mensagem}`;
+            const msgFormatada = encodeURIComponent(texto);
+
+            const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+
+            window.open(url, "_blank");
+
+        });
+    </script>
+</body>
+
+</html>
