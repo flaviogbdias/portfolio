@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/projeto.css">
+    <title>Projeto 6 — Flavio Dias</title>
+</head>
+
+<body>
+
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+        <a href="../index.html" class="nav-voltar">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M19 12H5M12 5l-7 7 7 7"/>
+            </svg>
+            Voltar ao portfólio
+        </a>
+        <span class="nav-titulo">Flavio Dias</span>
+    </nav>
+
+    <section class="projeto-hero">
+        <span class="projeto-badge">Projeto IOT</span>
+        <h1 class="projeto-titulo">Estacionameto-Iot</h1>
+        <p class="projeto-subtitulo">
+             O EstacioneIoT é um sistema de monitoramento inteligente de vagas de estacionamento utilizando
+              Internet das Coisas (IoT). O objetivo do projeto é detectar automaticamente a ocupação das 
+              vagas por meio de sensores de movimento, permitindo que usuários visualizem em tempo real 
+              quais vagas estão livres ou ocupadas.
+                O sistema integra dispositivos IoT com uma aplicação web, fornecendo informações atualizadas
+                 sobre o estado do estacionamento de forma simples e eficiente.
+        </p>
+    </section>
+
+    <div class="projeto-imagem-capa">
+        <img src="../img/telaEstacionamento.png" alt="Screenshot do projeto 1">
+    </div>
+
+    <div class="projeto-conteudo">
+
+        <div class="secao-card">
+            <h2 class="secao-titulo">Sobre o projeto</h2>
+            <p class="secao-texto">
+              O EstacioneIoT é um sistema de monitoramento inteligente de vagas de estacionamento que 
+              utiliza sensores IoT para detectar a ocupação das vagas em tempo real. O projeto integra
+              dispositivos de hardware e uma aplicação web, permitindo visualizar vagas livres e ocupadas
+               de forma rápida e eficiente.
+            Desenvolvido com fins acadêmicos, o sistema demonstra a aplicação prática de Internet das 
+            Coisas (IoT), comunicação em tempo real e integração entre hardware e software. O desenvolvimento 
+            foi dividido entre a equipe: Gabryel Rodrigues ficou responsável pelo backend, APIs REST e integração MQTT; 
+            Flavio Dias realizou a montagem do circuito IoT, configuração do ESP32 e integração dos sensores PIR; 
+            e Deivid Santos desenvolveu o frontend, a interface do usuário e a integração com as APIs.
+
+            </p>
+        </div>
+
+        <div class="grid-dois">
+            <div class="secao-card">
+                <h2 class="secao-titulo">Tecnologias</h2>
+                <div class="tecnologias-lista">
+                    <span class="tech-badge">Java - Spring Boot</span>
+                    <span class="tech-badge">Arquitetura MVC</span>
+                    <span class="tech-badge">Maven</span>
+                    <span class="tech-badge">html - css </span>
+                    <span class="tech-badge">javascript</span>
+                    <span class="tech-badge">IOT -  ESP32 </span>
+                    <span class="tech-badge">Sensor de Movimento PIR HC-SR501</span>
+                    <span class="tech-badge">MQTT para comunicação dos dispositivos</span>
+                </div>
+            </div>
+
+            <div class="secao-card">
+                <h2 class="secao-titulo">Funcionalidades</h2>
+                <ul class="funcionalidades-lista">
+                    <li>Controle de vaga de estacionamento</li>
+                    <li>facilitar  busca de vagas </li>
+                    <li>Controle para saber se esta lotado estacionamento</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="botao-acesso-wrapper">
+            <a href="https://github.com/Byelsantos11/Estacionamento-Iot" target="_blank" class="botao-acesso">
+                Acessar projeto
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
